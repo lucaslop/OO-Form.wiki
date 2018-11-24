@@ -1,6 +1,6 @@
 ## 1. Criar branch
 
-Para criar uma branch sua, pelo github desktop, você poder ir pelo próprio app
+Para criar uma branch sua, pelo github , você poder ir pelo site
 para isso faça:
 
   ### 1.1 - Entre no site do [projeto](https://github.com/lucasl12/OO-Form)
