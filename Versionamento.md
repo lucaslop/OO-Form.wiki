@@ -37,7 +37,28 @@ Depois clique no botão azul commit
 ### 2.3 Subindo para o github
 
 Agora é so clicar no botão Push Origin
+
 <a href="https://ibb.co/cPh6NA"><img src="https://preview.ibb.co/iZ4LhA/aefff.png" alt="aefff" border="0"></a><br />
+
+### 3.0 - Fazendo um pull request
+
+Depois de ter subido, o projeto vai estar na sua branch. Porém é preciso que todos do grupo tenha acesso a sua atualização, para que todos possam trabalhar ao mesmo tempo sem causar nenhum conflito. Para isso, tem a branch dev, lá vai ficar a parte de todo mundo. Por isso, quando terminar sua parte na sua branch, 
+
+  Clique em compare e pull Request
+
+  <a href="https://ibb.co/fX1mpq"><img src="https://preview.ibb.co/cSqe9q/ooo.png" alt="ooo" border="0"></a>
+
+  Escolha a branch dev, pois vai pegar da sua branch e "jogar" tudo para a brench dev
+
+  <a href="https://ibb.co/bTMK9q"><img src="https://preview.ibb.co/jwtAFV/aeioo.png" alt="aeioo" border="0"></a>
+  
+  Clique em create Pull request
+
+  <a href="https://ibb.co/fCj6pq"><img src="https://preview.ibb.co/hWcRpq/aieu.png" alt="aieu" border="0"></a>
+
+
+
+
 
 
 
