@@ -15,7 +15,7 @@ para isso faça:
 
   >perceba que está em from dev, sempre tem que está assim,pois iremos atualizar tudo na dev
 
-## 2.0 - Subir alterações para minha branch
+## 2.0 - Subir alterações para sua branch
  
   ### 2.1 Certifique-se que está na sua branch
 
